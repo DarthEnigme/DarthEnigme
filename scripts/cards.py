@@ -9,9 +9,10 @@ import sys
 
 import glass
 import retro
+import terminal
 from github_data import fetch
 
-THEMES = {"glass": glass, "retro": retro}
+THEMES = {"glass": glass, "retro": retro, "terminal": terminal}
 
 
 def main():
