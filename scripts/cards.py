@@ -10,9 +10,10 @@ import sys
 import glass
 import retro
 import terminal
+import daybreak
 from github_data import fetch
 
-THEMES = {"glass": glass, "retro": retro, "terminal": terminal}
+THEMES = {"glass": glass, "retro": retro, "terminal": terminal, "daybreak": daybreak}
 
 
 def main():
