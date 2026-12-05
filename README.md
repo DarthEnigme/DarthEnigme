@@ -1,20 +1,9 @@
-### Hi, I'm DarthEnigme 👋
-
-I build tools for homelabs and modded Minecraft servers, from dashboards and monitoring down to in-game Lua automation. Based in France 🇫🇷.
-
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions" width="100%" />
+  <img src="./cards/contributions.svg" alt="Contributions in the last year" width="100%" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="180" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-committed languages" height="180" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" height="180" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="When I commit" height="180" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DarthEnigme&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+  <img src="./cards/stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./cards/languages.svg" alt="Top languages" width="49%" />
 </p>
 
 #### 🔨 Projects
@@ -34,6 +23,8 @@ I build tools for homelabs and modded Minecraft servers, from dashboards and mon
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)

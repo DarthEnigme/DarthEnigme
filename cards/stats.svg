@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <clipPath id="clip"><rect width="440" height="240" rx="22"/></clipPath>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+  <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#15112e"/>
+  </linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+    <stop offset=".4" stop-color="#fff" stop-opacity=".04"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset=".45" stop-color="#fff" stop-opacity=".07"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".3"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38bdf8"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/>
+  </linearGradient>
+</defs>
+<style>
+  .lbl{font-size:11px;font-weight:600;letter-spacing:1.8px;fill:#a3acd0}
+  .m{font-size:12px;fill:#a3acd0}
+  .v{font-weight:700;fill:#f1f3ff}
+  .draw{stroke-dasharray:1;animation:draw 2s ease-out}
+  @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="440" height="240" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".7"><circle cx="40" cy="220" r="120" fill="#0ea5e9" opacity="0.45"/><circle cx="420" cy="20" r="120" fill="#7c3aed" opacity="0.5"/></g>
+  <rect width="440" height="240" fill="url(#sheen)"/>
+</g>
+<rect x=".5" y=".5" width="439" height="239" rx="21.5" fill="none" stroke="url(#edge)"/>
+<g><text x="26" y="40" class="lbl">GITHUB STATS</text><rect x="24" y="60" width="190" height="50" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="40" cy="78" r="4" fill="#38bdf8"/><text x="52" y="82" class="m" font-size="11">Commits · last year</text><text x="38" y="102" class="v" font-size="17">510</text><rect x="226" y="60" width="190" height="50" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="242" cy="78" r="4" fill="#a78bfa"/><text x="254" y="82" class="m" font-size="11">Stars earned</text><text x="240" y="102" class="v" font-size="17">0</text><rect x="24" y="118" width="190" height="50" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="40" cy="136" r="4" fill="#f472b6"/><text x="52" y="140" class="m" font-size="11">Pull requests</text><text x="38" y="160" class="v" font-size="17">44</text><rect x="226" y="118" width="190" height="50" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="242" cy="136" r="4" fill="#34d399"/><text x="254" y="140" class="m" font-size="11">Issues</text><text x="240" y="160" class="v" font-size="17">109</text><rect x="24" y="176" width="190" height="50" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="40" cy="194" r="4" fill="#fbbf24"/><text x="52" y="198" class="m" font-size="11">Public repos</text><text x="38" y="218" class="v" font-size="17">6</text><rect x="226" y="176" width="190" height="50" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="242" cy="194" r="4" fill="#fb7185"/><text x="254" y="198" class="m" font-size="11">Followers</text><text x="240" y="218" class="v" font-size="17">8</text></g>
+</svg>

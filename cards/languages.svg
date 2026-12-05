@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <clipPath id="clip"><rect width="440" height="240" rx="22"/></clipPath>
+  <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter>
+  <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#15112e"/>
+  </linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+    <stop offset=".4" stop-color="#fff" stop-opacity=".04"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset=".45" stop-color="#fff" stop-opacity=".07"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".3"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38bdf8"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/>
+  </linearGradient>
+</defs>
+<style>
+  .lbl{font-size:11px;font-weight:600;letter-spacing:1.8px;fill:#a3acd0}
+  .m{font-size:12px;fill:#a3acd0}
+  .v{font-weight:700;fill:#f1f3ff}
+  .draw{stroke-dasharray:1;animation:draw 2s ease-out}
+  @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="440" height="240" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".7"><circle cx="400" cy="230" r="130" fill="#db2777" opacity="0.4"/><circle cx="30" cy="20" r="110" fill="#0ea5e9" opacity="0.45"/></g>
+  <rect width="440" height="240" fill="url(#sheen)"/>
+</g>
+<rect x=".5" y=".5" width="439" height="239" rx="21.5" fill="none" stroke="url(#edge)"/>
+<g>
+  <text x="26" y="40" class="lbl">TOP LANGUAGES</text>
+  <clipPath id="bar"><rect x="26" y="62" width="388" height="12" rx="6"/></clipPath>
+  <rect x="26" y="62" width="388" height="12" rx="6" fill="#fff" fill-opacity=".06"/>
+  <g clip-path="url(#bar)"><rect x="26.0" y="62" width="343.9" height="12" fill="#38bdf8"/><rect x="371.9" y="62" width="15.8" height="12" fill="#a78bfa"/><rect x="389.7" y="62" width="8.6" height="12" fill="#f472b6"/><rect x="400.3" y="62" width="4.9" height="12" fill="#34d399"/><rect x="407.2" y="62" width="2.4" height="12" fill="#fbbf24"/><rect x="411.6" y="62" width="1.0" height="12" fill="#fb7185"/></g>
+  <rect x="26" y="104" width="190" height="32" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="42" cy="120" r="5" fill="#38bdf8"/><text x="56" y="125" class="v" font-size="13" font-weight="600">TypeScript</text><text x="202" y="125" class="m" text-anchor="end">89.2%</text><rect x="228" y="104" width="190" height="32" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="244" cy="120" r="5" fill="#a78bfa"/><text x="258" y="125" class="v" font-size="13" font-weight="600">Lua</text><text x="404" y="125" class="m" text-anchor="end">4.6%</text><rect x="26" y="144" width="190" height="32" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="42" cy="160" r="5" fill="#f472b6"/><text x="56" y="165" class="v" font-size="13" font-weight="600">JavaScript</text><text x="202" y="165" class="m" text-anchor="end">2.7%</text><rect x="228" y="144" width="190" height="32" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="244" cy="160" r="5" fill="#34d399"/><text x="258" y="165" class="v" font-size="13" font-weight="600">Python</text><text x="404" y="165" class="m" text-anchor="end">1.8%</text><rect x="26" y="184" width="190" height="32" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="42" cy="200" r="5" fill="#fbbf24"/><text x="56" y="205" class="v" font-size="13" font-weight="600">CSS</text><text x="202" y="205" class="m" text-anchor="end">1.1%</text><rect x="228" y="184" width="190" height="32" rx="12" fill="url(#chip)" stroke="#fff" stroke-opacity=".12"/><circle cx="244" cy="200" r="5" fill="#fb7185"/><text x="258" y="205" class="v" font-size="13" font-weight="600">PowerShell</text><text x="404" y="205" class="m" text-anchor="end">0.6%</text>
+</g>
+</svg>
