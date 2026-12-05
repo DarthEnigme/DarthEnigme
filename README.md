@@ -12,9 +12,8 @@
 |---|---|
 | [**NanoDash**](https://github.com/DarthEnigme/Dashboard) | Self-hosted homelab dashboard: uptime history, alerts, a public status page, Docker/Proxmox controls and 60+ integrations. Imports Homepage configs. |
 | [**Matcha Latte**](https://github.com/DarthEnigme/matcha-latte) | Create-focused NeoForge 1.21.1 modpack with 200+ mods, including Mekanism, AE2 and ComputerCraft. Comes with its own build tooling. |
-| [**cc-reactor-safety**](https://github.com/DarthEnigme/cc-reactor-safety) | CC: Tweaked controller that scrams Create: Nuclear reactors before meltdown and sends alerts to chat or Discord. |
+| [**earlgrey-cc**](https://github.com/DarthEnigme/earlgrey-cc) | My ComputerCraft (CC: Tweaked) programs in one repo: Create: Nuclear reactor safety with auto-restart and monitoring, a real-world clock, and more. |
 | [**Warden**](https://github.com/DarthEnigme/Warden) | Server infrastructure configs: a modified Pelican egg and Grafana dashboards. |
-| [**Scripts**](https://github.com/DarthEnigme/Scripts) | Scripts I've written from 2014 to 2026. |
 
 #### 🧰 Stack
 
