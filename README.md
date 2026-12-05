@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./cards/retro/contributions.svg" alt="Contributions in the last year" width="100%" />
+  <img src="./cards/daybreak/contributions.svg" alt="Contributions in the last year" width="100%" />
 </p>
 <p align="center">
-  <img src="./cards/retro/stats.svg" alt="GitHub stats" width="49%" />
-  <img src="./cards/retro/languages.svg" alt="Top languages" width="49%" />
+  <img src="./cards/daybreak/stats.svg" alt="GitHub stats" width="49%" />
+  <img src="./cards/daybreak/languages.svg" alt="Top languages" width="49%" />
 </p>
 
 #### 🔨 Projects

@@ -13,6 +13,8 @@ PALETTE = {
     "ramp": ["#3b1f78", "#7c3aed", "#c084fc", "#f472b6", "#fdba74"],
     "off": "#1d1533",
     "lights": ["#f472b6", "#fdba74", "#c084fc"],
+    "round_lights": True,
+    "scanlines": False,
 }
 
 contributions_card = partial(retro.contributions_card, p=PALETTE)

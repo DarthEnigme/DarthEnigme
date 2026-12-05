@@ -21,12 +21,20 @@ GITHUB = {
     "ramp": ["#0e4429", "#006d32", "#26a641", "#39d353"],  # LEDs, dark to bright
     "off": "#161b22",      # unlit LEDs
     "lights": ["#f85149", "#d29922", "#3fb950"],  # window buttons
+    "round_lights": False,  # round window buttons instead of square pixels
+    "scanlines": True,      # CRT scanline overlay
 }
 
 
 def frame(w, h, title, body, p):
-    lights = "".join(f'<rect x="{14 + i * 14}" y="11" width="8" height="8" fill="{c}"/>'
-                     for i, c in enumerate(p["lights"]))
+    if p.get("round_lights"):
+        lights = "".join(f'<circle cx="{20 + i * 18}" cy="15" r="5.5" fill="{c}"/>'
+                         for i, c in enumerate(p["lights"]))
+    else:
+        lights = "".join(f'<rect x="{14 + i * 14}" y="11" width="8" height="8" fill="{c}"/>'
+                         for i, c in enumerate(p["lights"]))
+    scan = (f'<rect y="31" width="{w}" height="{h - 31}" fill="url(#scan)" opacity=".28"/>'
+            if p.get("scanlines", True) else "")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="{MONO}" font-size="13">
 <defs>
   <clipPath id="clip"><rect width="{w}" height="{h}" rx="6"/></clipPath>
@@ -49,7 +57,7 @@ def frame(w, h, title, body, p):
   <g filter="url(#neon)">{lights}</g>
   <text x="{w / 2}" y="20" class="m" font-size="12" text-anchor="middle">{escape(title)}</text>
   {body}
-  <rect y="31" width="{w}" height="{h - 31}" fill="url(#scan)" opacity=".28"/>
+  {scan}
 </g>
 <rect x=".5" y=".5" width="{w - 1}" height="{h - 1}" rx="5.5" fill="none" stroke="{p['border']}"/>
 </svg>
